@@ -1,4 +1,4 @@
-![Game Shenanigans](banner.jpg)
+![Game Shenanigans](https://raw.githubusercontent.com/Game-Shenanigans/.github/main/profile/banner.jpg)
 
 > "Shenanigans - high-spirited or mischievous activity."
 
